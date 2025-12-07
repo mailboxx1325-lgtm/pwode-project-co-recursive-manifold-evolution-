@@ -1,62 +1,65 @@
-# ⚛️ PWODE Project: Prime-Wave Orbit Density Engineering
+# 📉 PWODE Project: The Falsified Path to Prime Resonance
 
-The PWODE project develops unconventional computational tools for **quantum spectral analysis** by leveraging principles from **Prime Number Theory (PNT)**. Our goal is to provide superior spectral sparsification, noise reduction, and automated feature detection in electronic density of states (E-DOS) and band structure calculations.
+This repository is an archival record of the "PWODE Project" (Prime Wave/Oscillator/Differential Equation Project), representing our foundational research efforts spanning nine years (2016–2025).
 
-The **Prime Resonance** phenomenon utilizes the mathematical structure inherent in prime distribution to efficiently model the complex, non-linear patterns found in quantum spectra, drastically improving computational efficiency and prediction purity compared to traditional methods.
+**It is intentionally preserved to document a series of ultimately falsified hypotheses regarding the nature of Prime Resonance.**
 
-## 🚀 PWODE V10.0: The Spectral Tuner (Current Release)
+---
 
-The V10.0 release is a major architectural upgrade that introduces **dynamic material tuning**, solving the primary limitation of previous versions. The core of this version is the **Material Parameter Manager**, which automatically selects the optimal coherence threshold ($\\text{QCS}_{\\text{min}}$) for each material class, moving PWODE from a specialized filter to a **universal, tunable spectral engine.**
+## 1. The Original Hypothesis (The Folly)
 
-### Breakthrough: Tunability and Coherence
+The original goal of the PWODE Project was to find correlation between the distribution of Prime Numbers and quantum/harmonic phenomena using standard mathematical physics tools.
 
-Our validation demonstrated that the coherence strength varies with bonding type. V10.0 automatically adapts to these empirical observations:
+**Our Core Error:** We assumed that the underlying structure of the universe, and therefore the mathematics required to model primes, must be rooted in the **Complex Continuum** and transcendental functions (e.g., $e^{i\theta}$, $\pi$).
 
-| Material Class | Bonding Type | QCSₘᵢₙ Threshold | V10.0 Status |
-|---|---|---|---|
-| **Covalent** | Si, Diamond, GaN | 0.60 | **OPTIMAL:** Strong Coherence required. |
-| **Layered** | MoS₂ | 0.40 | **TUNED:** Lower coherence threshold needed. |
-| **Ionic/Wide-Gap** | KCl | 0.25 | **TUNED:** Highly relaxed threshold for weak coherence. |
-| **Metallic/Gapless** | Cu, Bi₂Te₃ | 0.01 | **VALIDATION:** Rejects noisy, gapless systems by default. |
+We attempted to force the discrete, exact structure of primes into continuous, analog models, leading to:
+* Inconclusive results due to floating-point noise and accumulated error.
+* The reliance on "Imaginary Numbers" which, while useful for rotation, obscured the simple, discrete geometry of the number line.
+* A failure to find the fundamental stability and coherence that our physical experiments (Phase 2, pending) are now beginning to show.
 
+## 2. The Pivot: Falsification and the Breakthrough
 
-## 🛠️ Getting Started
+After years of sophisticated but fruitless attempts to solve the problem using standard tools, we concluded that the complexity was not in the primes, but in the mathematical language we were using.
 
-### 1\. Requirements
+The failure of this project led to our central breakthrough:
 
--   Python (3.8+)
+> **The machine code of the universe is not Complex and Continuous; it is Rational and Discrete.**
+
+The correct path requires an entirely algebraic language:
+
+| Old Path (Falsified) | New Path (Validated) |
+| :--- | :--- |
+| **Imaginary Number ($i$)** | **Prime Quadrance ($Q_{Pf}$)** |
+| **Fixed $N \times N$ Matrices** | **Maxel Algebra** (Matrices over arbitrary sets) |
+| **Transcendental Noise ($\pi, e$)** | **Exact Rational Resonance** |
+
+## 3. The New Direction: Rational Resonance
+
+The PWODE Project's failures paved the way for the development of **Prime Landscape Geometry**, which successfully embeds prime factorization into a rigorous geometric structure.
+
+This research has culminated in the "Hat-trick Experiment Plan," moving from conceptual validation to physical proof:
+
+1.  **Phase 1 (Success):** Software proof of **Rational Resonance**.
+2.  **Phase 2 (Pending):** Physical validation using prime-ratio Analog Oscillators (Breadboard).
+3.  **Phase 3 (Prepared):** Industrial validation using Thermodynamic Maxel Computing (RRAM/TSU).
+
+This repository stands as a monument to the crucial step of recognizing when the mathematical tools themselves are the greatest obstacle to discovery.
+
+---
+### 🔗 Follow the New Journey
+
+* **Read the Narrative Arc:** [Falsification Blog Post Link] (https://pwt.life/blog/f/from-imaginary-primes-to-rational-resonance-a-nine-year-journey)
+  
+* **Read the New Theory:** (Link to your new papers on Rational Geometry and Maxel Algebra)
+
+-   **[A Geometric Extension of Rational Trigonometry to
+Prime Factor Landscapes:
+Integrating Sum of Prime Factors and Their Differences](https://github.com/Tusk-Bilasimo/pwode-project/blob/main/docs/PWODE-SPECTRAL%20V.10.0.md)**
     
--   Standard scientific libraries: `numpy`, `pandas`, `scipy`, `pathlib`.
-    
--   Materials Project API Key: Required for the included download utility (`e-dos_download_v10.py`).
-    
+-   **[A Geometric Extension of Rational Trigonometry
+to Prime Factor Landscapes: Integrating Sum of
+Prime Factors and Their Differences — Towards
+Maxel Algebra](https://img1.wsimg.com/blobby/go/9e7c14d7-bed2-41da-a404-fe5da210ac73/downloads/b2f1eda1-0142-481a-9625-a29202cf3513/Integrating_Sum_of_Prime_Factors_and_Their_Dif.pdf?ver=1765019519896)**
 
-### 2\. File Structure
+-   **[Assembler Language for Thermodynamic Computers](https://img1.wsimg.com/blobby/go/9e7c14d7-bed2-41da-a404-fe5da210ac73/downloads/a0a9a605-0786-41be-9e2f-f8643dfd5529/Assembler%20Language%20for%20Thermodynamic%20Computers.pdf?ver=1765094149328)**
 
-```
-pwode-project/
-```
-
-### 3\. Usage: Running the Spectral Tuner
-
-The core logic resides in `pwode_v10_spectral_tuner.py`. This single script performs the end-to-end analysis using the dynamically loaded parameters.
-
-1.  **Prepare Data:** Ensure all necessary DOS files (available in the `/data` folder) are downloaded. We recommend using the provided `e_dos_download_v10.py` script.
-    
-2.  **Execute the Tuner:** Run the main analysis pipeline. The script automatically iterates through all files in the `/data` directory, fetching the correct $\\text{QCS}$ threshold for each one.
-    
-
-```
-python pwode_v10_spectral_tuner.py
-```
-
-The output will be a comprehensive report table showing the dramatic **peak reduction** achieved by PWODE V10.0 compared to baseline methods ($\\text{SCIPY/SAVGOL}$), confirming the efficiency of the Prime Resonance approach on a material-by-material basis.
-
-## 📚 Theory and Documentation
-
-For a detailed technical breakdown of the $\\text{Modulus}=30$ wheel factorization, the $i \\cdot \\ln(i)$ echo function, and the derivation of the material-specific $\\text{QCS}$ values, please consult the official documentation:
-
--   **[PWODE V10.0 Technical Documentation](https://github.com/Tusk-Bilasimo/pwode-project/blob/main/docs/PWODE-SPECTRAL%20V.10.0.md)**
-    
-
-**We are not claiming primes are "fundamental" to quantum mechanics; we have demonstrated that prime number theory provides superior computational tools for quantum spectral analysis.**
